@@ -2,9 +2,7 @@ numpy
 sounddevice
 soundfile
 webrtcvad
-vad-
 
-# PyTorch + torchaudio first (choose the right index for your platform/CUDA)
 torch
 torchaudio
 
@@ -12,14 +10,8 @@ torchaudio
 silero-vad
 onnxruntime
 
-# # NeMo (ASR subset)
-# nemo_toolkit
-# hydra-core
-# omegaconf
-# lightning
-# lhotse
-# einops
-# transformers
-# sentencepiece
-# pandas
-# jiwer
+librosa
+tqdm
+scikit-learn
+matplotlib
+onnx 
